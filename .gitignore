@@ -1,0 +1,9 @@
+# secrets: never publish
+config.yml
+keystore.p12
+*.p12
+*.jks
+# fdroidserver working files
+tmp/
+build/
+.fdroid*

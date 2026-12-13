@@ -1,0 +1,26 @@
+Categories:
+  - Messaging
+License: GPL-3.0-only
+AuthorName: cherubinbila
+WebSite: https://github.com/cherubinbila/Messages
+SourceCode: https://github.com/cherubinbila/Messages
+IssueTracker: https://github.com/cherubinbila/Messages/issues
+Changelog: https://github.com/cherubinbila/Messages/blob/main/CHANGELOG.md
+
+Name: Messages
+Summary: SMS/MMS app, independent fork of Fossify Messages
+Description: |-
+  Messages is an independent fork of Fossify Messages: an offline, ad-free,
+  open-source SMS/MMS app. It is not an official Fossify app.
+
+  What's different from Fossify Messages:
+
+  * Every message shows its time, received messages also show when they were sent, and sent messages keep their sent/delivered ticks.
+  * Failed SMS show why they failed and are resent with a tap.
+  * Sent SMS are no longer shown as failed when they were delivered, and messages no longer stay in "Sending…" forever.
+  * New messages show up right away in an open conversation, with a counter on the scroll-to-bottom button.
+  * Many fixes for the recycle bin, scheduled messages, backups, notifications and dual SIM.
+
+  The app's code changes were written with the help of an AI assistant (Claude).
+
+  Everything else works like Fossify Messages: SMS/MMS and group messaging, blocking numbers and keywords, message backup, lock screen privacy, search, Material design and dark theme.
